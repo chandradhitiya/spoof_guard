@@ -1,0 +1,19 @@
+name: spoof_guard
+description: >-
+  Spot disguised file names, lookalike domains, misleading links and hidden
+  Unicode characters before a user taps on them. Pure Dart, offline.
+version: 0.1.0
+repository: https://github.com/chandradhitiya/spoof_guard
+topics:
+  - security
+  - phishing
+  - unicode
+  - url
+  - chat
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  lints: ">=2.1.0 <7.0.0"
+  test: ^1.24.0
